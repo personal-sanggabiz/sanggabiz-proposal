@@ -33,6 +33,13 @@ Contoh: `03-strategi-dan-metode-pelaksanaan.png`.
 - Panah putih menghubungkan kotak mengikuti urutan.
 - Dipakai untuk: gambaran pelaksanaan end to end yang rinci pada program besar.
 
+## Tipe 4: Sales kit (brosur A4 empat halaman)
+Contoh dan standar lengkap: folder `sales-kit-pak-dah/` (mulai dari `00-README-Sales-Kit-Pak-Dah.md`).
+- Empat halaman A4 tegak: sampul, masalah dan solusi, struktur program, fasilitas dan ajakan daftar.
+- Keluarga warna oranye (`#EA7226` sampai `#F4A31D`) dengan satu gradien per halaman, merah `#C41C24` untuk nama program dan tombol daftar, navy `#2A284C` di label pil krem.
+- Maskot program, mockup hasil nyata di sampul, butir bertanda kotak centang.
+- Dipakai untuk: bahan pemasaran program pelatihan. Bukan pengganti proposal.
+
 ## Catatan
 - Format ini memakai warna cyan dan biru. Compro Sanggabiz memakai navy `#0B396D` dan kuning `#FFC00C`. Pilih satu keluarga warna per dokumen dan konsisten. Proposal SLB Kaltim memakai keluarga compro.
 - Format standar belum dipasang di proposal SLB Kaltim. Dipakai bila nanti diperlukan.
