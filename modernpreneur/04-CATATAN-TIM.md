@@ -1,0 +1,311 @@
+# CATATAN TIM: Proposal Program Offline Modernpreneur v1
+
+Isi catatan ini hanya untuk tim. Hitungan internal tidak dimuat di dokumen klien.
+
+## 1. Keputusan yang perlu dikonfirmasi
+
+| Hal | Di v1 | Yang perlu diputuskan |
+|---|---|---|
+| Pembaca proposal | Ditulis untuk Mas Putra sebagai founder, dengan ringkasan pimpinan yang juga bisa dibaca manajer atau CEO Sanggabiz | Bila dokumen hanya untuk internal Sanggabiz, bagian skema kerja sama bisa dipadatkan |
+| Skema kerja sama | Fase 1 jasa penuh. Fase 2 berbagi risiko: 60 persen jasa tim dibayar tetap, laba dibagi 50:50 | Persetujuan pimpinan Sanggabiz atas risiko kehilangan 40 persen nilai jasa tim Fase 2 (sekitar Rp 18,4 juta) bila tidak ada laba |
+| Harga tiket | Opsi tengah: Rp 199 - 299 ribu, Rp 850 ribu - 1,25 juta, Rp 8 - 10 juta | Ditetapkan setelah survei minat dan data harga high-ticket Modernpreneur |
+| Tempat | Sofyan Hotel Tebet | Penawaran tertulis, nama dan ukuran ruang, musala, akses kursi roda |
+| Tanggal | Temu Audiens 30 Januari, workshop 24 April, coaching 22 Mei, 5 Juni, 19 Juni 2027 | Ketersediaan Mas Putra dan hotel. Cek ulang setelah sidang isbat |
+| PPN | Belum ditulis | Status PKP Sanggabiz (lihat `ARAHAN-PRIYO.md` bagian 6) |
+| Honor Mas Putra | Tidak masuk anggaran karena pendapatan tiket milik Modernpreneur | Konfirmasi ke Mas Putra |
+
+## 2. Isian untuk tim (stabilo kuning, cari `ISI TIM`)
+
+| Bagian | Isian |
+|---|---|
+| Bab 2.3 | Harga dan jumlah klien program high-ticket Modernpreneur |
+| Bab 5.1 | Daftar klien korporat Sanggabiz yang bisa didekati untuk kelas kantor |
+| Bab 6.1 | Nama, peran, dan pengalaman acara offline anggota tim |
+| Bab 7.1 | Nama ruang, ukuran, kapasitas. Penawaran tertulis hotel. Musala, akses kursi roda, jarak stasiun KRL |
+| Bab 8 | Cara menulis pajak |
+| Bab 11 | Nama penanggung jawab, jabatan, nomor WhatsApp |
+
+## 3. Daftar cek klaim sebelum kirim
+
+1. Semua angka pasar dan harga dari riset 30 November 2026 bertanda [P]. Halaman sumber belum dibuka langsung karena jaringan sesi menolak sebagian domain. Buka ulang minimal: Sofyan Hotel Tebet, Loket pricing, UMP DKI, BPS DKI ketenagakerjaan, dan halaman harga pembanding di rujukan [9].
+2. Harga paket Sofyan Hotel Tebet berasal dari halaman yang tidak bertanggal. Wajib penawaran tertulis.
+3. Klaim "Hotel Sofyan dikenal sebagai hotel syariah" sengaja tidak dimuat di proposal karena belum dicek.
+4. Penduduk usia 25-44 di DKI 3,3 juta adalah hitungan kami dari empat baris tabel BPS DKI 2025.
+5. Patokan konversi (1 - 3 persen followers, 5 - 15 persen penawaran high-ticket) berasal dari vendor global, bukan data Indonesia. Di proposal ditulis sebagai asumsi.
+6. Tanggal Ramadan, Idul Fitri, dan Idul Adha 2027 masih perkiraan.
+7. Rujukan metode (andragogi, Bloom, Kirkpatrick, ADDIE) diambil dari daftar proposal sebelumnya dan belum dibuka ulang di sesi ini.
+8. Pernyataan "pengalaman kami menyelenggarakan pelatihan tatap muka" di Bab 3.1 merujuk ke portofolio di compro Sanggabiz 2026.
+
+## 4. Hitungan internal
+
+Dihitung oleh `_build/build_proposal.js`. Jalankan ulang skrip untuk melihat angka terbaru.
+
+| Komponen | Fase 1 | Fase 2 | Pilot |
+|---|---|---|---|
+| Biaya langsung acara | 22.500.000 | 45.950.000 | 68.450.000 |
+| Jasa tim | 22.900.000 | 46.050.000 | 68.950.000 |
+| Biaya langsung dan jasa (D) | 45.400.000 | 92.000.000 | 137.400.000 |
+| Fee 10 persen | 4.540.000 | 9.200.000 | 13.740.000 |
+| Total | 49.940.000 | 101.200.000 | 151.140.000 |
+
+Pendapatan tiket bersih (setelah Loket 3,5 persen), harga rata-rata dengan asumsi separuh pembeli early bird:
+
+| Skenario | Peserta (A1/A2/A3) | Pendapatan bersih | Fase 2 setelah biaya langsung dan jasa penuh | Hasil Modernpreneur (rekomendasi) | Hasil Sanggabiz terhadap tarif penuh (rekomendasi) |
+|---|---|---|---|---|---|
+| Konservatif | 35 / 20 / 4 | 63.414.975 | -36.995.000 | -60.105.025 | -13.880.000 |
+| Dasar | 50 / 30 / 7 | 103.206.750 | -807.500 | -29.119.500 | -5.073.750 |
+| Optimis | 60 / 40 / 10 | 141.797.100 | 35.380.000 | -8.622.900 | 13.020.000 |
+
+Titik impas biaya langsung per acara: Temu Audiens 94 orang (melebihi kapasitas 60), workshop 28 orang, coaching 3 orang.
+
+Pilot menutup seluruh biaya (termasuk fee) bila coaching Rp 15 juta terisi 9 orang, dengan A1 dan A2 pada skenario dasar. Pada harga Rp 10 juta butuh 13 orang, melebihi kapasitas 12.
+
+Hasil Sanggabiz "terhadap tarif penuh" membandingkan uang yang diterima dengan nilai jasa tim pada tarif standar. Biaya riil tim internal lebih rendah bila anggota tim sudah digaji tetap. [ISI TIM: biaya riil tim internal per orang-bulan untuk menghitung laba Sanggabiz yang sebenarnya]
+
+Temuan utama untuk pimpinan: tiga acara dalam enam bulan belum cukup untuk menutup tim penuh. Uang datang dari coaching. Bila harga high-ticket Modernpreneur sekarang Rp 15 juta atau lebih, pilot bisa impas. Bila di bawah Rp 10 juta, pertimbangkan memperkecil Fase 1 (tanpa hotel, sponsor konsumsi) atau menaikkan frekuensi acara di putaran berikutnya.
+
+## 5. Tempat cadangan (tidak dimuat di dokumen klien)
+
+| Tempat | Paket | Sumber |
+|---|---|---|
+| Azka Hotel, Matraman | Setengah hari Rp 260.000, sehari Rp 380.000, termasuk pajak dan servis (promo 26 Mei 2026) | `02-RISET-HARGA-JAKARTA.md` |
+| Liberty Hotel Thamrin | Setengah hari 4 jam Rp 278.000 net, minimal 10 orang | sama |
+| Golden Boutique Hotel Melawai, Blok M | Setengah hari Rp 250.000 nett, halaman lama | sama |
+| Kutaraja Hotel, Jakarta Pusat | Rp 140.000 per orang di XWORK, durasi belum jelas, ballroom 35 - 130 orang | sama |
+| Ambhara Hotel, Blok M | Setengah hari 5 jam Rp 400.000, di atas rentang pilot | sama |
+
+## 6. Riwayat
+
+- 30 November 2026: v1 dibuat dari MoM 27 November 2026, data followers @masputra.ip, dan riset harga dan pasar Jakarta.
+
+## 7. Versi 2 (30 November 2026)
+
+Permintaan tim (kutipan, tidak diubah):
+
+> untuk biaya mungkin jangan langsung ketika berhalan , itu terlihat tidak masuk akal dan beresiko, aku penegne proposalnya dilihat dair break time , jadi kita akan melakukan beberapa hal seperti pendaftaran dll, tapi kalau nanti angka sekian ada yang daftar di jakarta maka kita hentikan atau dirubah caraya, jadi di fase 0 itu seperti fase validasi bersama apakah kelas ini bagus dilakukan dengan syarat ini dan hal2 ini aja yang kana kita lakukan untuk kmelakuikan validasi itu. dan berikan kedua belah pihak harus ngapaiun dan habis berapa, jadi jelas tanggung jawba msing2 dan kelaur apa masing2(dari segi orang dan finance)
+
+Tafsiran Claude: "break time" dibaca sebagai titik impas (break-even) dan titik berhenti. Koreksi bila maksudnya lain.
+
+Yang berubah dari v1:
+1. Fase 0 validasi bersama 5 minggu (7 Desember 2026 - 9 Januari 2027). Tidak ada sewa tempat. Pendaftaran minat gratis dan kursi prioritas dengan tanda jadi Rp 250.000 yang dikembalikan penuh bila batal.
+2. Temu Audiens di hotel dihapus karena tidak menutup biaya vendornya sendiri walaupun penuh.
+3. Tiga titik keputusan dengan angka dari titik impas: 11 Januari (kursi prioritas 25), 16 Januari (kursi lunas, impas vendor 21), 3 April (coaching 5).
+4. Tabel siapa keluar apa (orang dan uang) per fase.
+5. Workshop dimajukan ke Sabtu 30 Januari 2027, harga opsi naik ke Rp 1.200.000 kursi prioritas dan Rp 1.500.000 normal. Coaching 17 April, 8 Mei, 22 Mei 2027.
+6. Skema uang disederhanakan: Fase 0 tidak ditagih (Modernpreneur dana iklan Rp 1 juta, Sanggabiz waktu tim Rp 12,25 juta). Fase 1 dan 2 dibayar penuh setelah lolos titik keputusan. Bagi hasil 20 persen laba program untuk Sanggabiz bila laba positif.
+7. Istilah akademik dihapus sesuai `ATURAN-PROPOSAL.md` bagian 0. Panjang 17 halaman.
+
+Keputusan yang perlu persetujuan pimpinan Sanggabiz:
+1. Waktu tim Fase 0 senilai Rp 12.250.000 tidak ditagih, apa pun hasilnya.
+2. Bagi hasil 20 persen laba program.
+3. Pada batas bawah (workshop 25 peserta, coaching batal) Modernpreneur rugi sekitar Rp 21,1 juta. Angka ini terlihat di ringkasan. Bila terlalu besar bagi Mas Putra, naikkan batas lanjut workshop atau pakai ruang yang lebih hemat.
+
+Hitungan v2 (dari `_build/build_proposal.js`):
+
+| Fase | Biaya vendor | Jasa tim | Total dengan fee |
+|---|---|---|---|
+| Fase 0 | 1.000.000 (iklan, dibayar Modernpreneur) | 12.250.000 (tidak ditagih) | tidak ditagih |
+| Fase 1 | 26.800.000 | 21.050.000 | 52.635.000 |
+| Fase 2 | 18.150.000 | 20.500.000 | 42.515.000 |
+
+| Skenario | Workshop / coaching | Laba program | Modernpreneur | Sanggabiz terhadap tarif penuh |
+|---|---|---|---|---|
+| Berhenti di Fase 0 | 0 / 0 | -1.000.000 | -1.000.000 | -12.250.000 |
+| Batas bawah | 25 / 0 | -21.066.250 | -21.066.250 | -7.465.000 |
+| Dasar | 30 / 7 | 3.727.500 | 2.982.000 | -2.854.500 |
+| Optimis | 40 / 10 | 42.810.000 | 34.248.000 | 4.962.000 |
+
+Titik impas: workshop 21 peserta untuk biaya vendor, 41 untuk biaya penuh. Coaching 3 untuk biaya vendor, 5 untuk biaya penuh. Program impas penuh pada workshop 30 dan coaching 7.
+
+## 8. Versi 3 (30 November 2026)
+
+Permintaan tim: Ringkasan untuk Pimpinan diberi visual SVG supaya hal penting terbaca tanpa mencerna teks panjang.
+
+Yang berubah dari v2: Ringkasan diganti lima visual dengan judul yang menjawab empat pertanyaan pimpinan (keadaan lapangan, kita melakukan apa, keluar berapa oleh siapa, dapat berapa) ditambah titik impas. Tabel empat pertanyaan dan tabel hasil di ringkasan v2 dihapus karena isinya sudah ada di visual. Bab lain sama dengan v2.
+
+Cara kerja: `_build/visual.js` membuat SVG dari angka yang dihitung `_build/build_proposal.js`, lalu membuat PNG cadangan lewat Chromium. Docx memuat SVG dengan PNG cadangan. Berkas visual ada di `_build/visual/`. Visual hasil tiap pihak adalah perkiraan hitungan kami dan diberi keterangan itu di dalam gambar.
+
+## 9. Versi 4 (30 November 2026)
+
+Masukan tim atas v3 (diringkas): keuntungan Mas Putra terlalu tipis, harga workshop dan coaching melampaui tabel pasar di v3, dan biaya tempat dihitung tetap untuk 50 orang. Hasil pengecekan Claude atas masukan itu:
+1. Benar. Tambahan: honor Mas Putra tidak masuk anggaran, jadi laba bagiannya belum membayar waktunya.
+2. Workshop benar sebagian: di atas baris workshop sehari, tetapi ada pembanding personal branding 8 jam Rp 4 juta. Coaching keliru pembanding: kelas untuk menjadi coach adalah produk lain. Pembanding yang setara adalah program pendampingan Rp 15 - 17 juta.
+3. Benar. Rp 15,3 juta bila hanya tempat per peserta, Rp 14,1 juta bila buku kerja juga per peserta (dengan jasa tim v3).
+
+Yang berubah di v4:
+1. Tempat, makan, dan buku kerja dihitung per peserta yang membayar. Workshop: peserta ditambah 8 tim. Coaching: peserta ditambah 3 tim per pertemuan. Tabel anggaran ditampilkan pada kapasitas penuh.
+2. Jasa tim dirampingkan. Fase 1 dari Rp 21.050.000 ke Rp 16.450.000: desain konten memakai ulang bahan Fase 0 (2 juta ke 1 juta), admin penjualan 0,5 ke 0,25 orang-bulan, MC Rp 1.500.000 ke Rp 750.000 (standar `STANDAR-HARGA.md` 4A), kru 5 ke 4, manajer proyek 0,4 ke 0,3 orang-bulan. Fase 2 dari Rp 20.500.000 ke Rp 17.450.000: desain 2 juta ke 1 juta, kru 6 ke 3 orang-hari, manajer proyek 0,4 ke 0,3.
+3. Tabel 1.3 memisahkan kelas untuk menjadi coach dari program pendampingan, ditambah paragraf posisi harga. Kartu visual keadaan lapangan diperbaiki.
+4. Bab 6.4 nilai waktu Mas Putra: hasil Modernpreneur dibagi jam kerja (Fase 0 8 jam, Fase 1 18 jam, Fase 2 24 jam), dibandingkan honor narasumber standar Rp 1.000.000 per jam.
+5. Bab 6.5 pilihan bila hasil masih tipis: admin dipegang Modernpreneur, harga coaching mengikuti high-ticket, sponsor konsumsi, workshop 50 kursi.
+6. Titik keputusan H-14 memakai batas 15 kursi (sebelumnya titik impas vendor).
+
+Hitungan v4:
+
+| Skenario | Workshop / coaching | Laba program | Modernpreneur | Per jam Mas Putra | Sanggabiz terhadap tarif penuh |
+|---|---|---|---|---|---|
+| Berhenti di Fase 0 | 0 / 0 | -1.000.000 | -1.000.000 | | -12.250.000 |
+| Batas bawah | 25 / 0 | -8.223.750 | -8.223.750 | | -8.632.500 |
+| Dasar | 30 / 7 | 23.775.000 | 19.020.000 | sekitar 380.000 | -667.500 |
+| Optimis | 40 / 10 | 54.470.000 | 43.576.000 | sekitar 870.000 | 6.234.000 |
+
+Titik impas: workshop 11 peserta untuk biaya vendor, 34 untuk biaya penuh. Coaching 1 untuk biaya vendor, 4 untuk biaya penuh. Program impas penuh pada workshop 30 dan coaching 4.
+
+Yang perlu dicek:
+1. Hotel biasanya punya jumlah minimum dan batas konfirmasi jumlah peserta. Asumsi per peserta harus tertulis di penawaran hotel. [ISI TIM: minimum pax dan batas konfirmasi]
+2. Jasa tim yang lebih ramping perlu disetujui tim pelaksana Sanggabiz: apakah 4 kru dan 0,25 orang-bulan admin cukup untuk 40 peserta.
+3. Pada skenario dasar, Mas Putra baru dibayar sekitar Rp 380.000 per jam, di bawah honor narasumber Rp 1.000.000. Ini ditulis terbuka di Bab 6.4.
+
+## 10. Versi 5 (2 Desember 2026)
+
+Permintaan tim (kutipan, tidak diubah):
+
+> Buatkan versi terbaru dengan skema berbeda, untuk awal mula saya ingin uji coba dengan kelas onlinenya terlebih dahulu, jadi fase 0 adalah uji coba market dengan jualan kelas online. Tahapannya bisa Kelas online 2 kali dulu baru nanti masuk ke kelas offline.
+
+Yang berubah dari v4:
+1. Fase 0 diganti uji pasar lewat dua kelas online berbayar lewat Zoom: kelas 1 Selasa 12 Januari 2027 (Rp 99.000 - 149.000), kelas 2 Selasa 26 dan Kamis 28 Januari 2027 (Rp 299.000 - 399.000). Kursi prioritas tatap muka dibuka di akhir kelas 2.
+2. Skema uang Fase 0: biaya vendor dikembalikan dulu ke Modernpreneur, sisa pendapatan dibagi 50:50. Jasa tim Sanggabiz Fase 0 tidak ditagih.
+3. Workshop pindah ke Sabtu 17 April 2027 (setelah Ramadan dan Idul Fitri). Coaching 22 Mei, 5 Juni, 19 Juni 2027. Bagi hasil 20 persen dihitung dari laba Fase 1 dan 2 saja.
+4. Empat titik keputusan: 15 Januari (pembeli kelas 1), 1 Februari (tanda jadi tatap muka), 3 April (H-14 workshop), 8 Mei (coaching).
+5. Visual alur baru dua baris dan titik impas tiga skala (`visual.js` fungsi `alurOnlineOffline` dan `titikImpasN`). Keluaran di `_build/visual-v5/`.
+6. Tabel harga menambah baris kelas online dan webinar: Satu Persen webinar mulai Rp 100.000 dan kelas online mulai Rp 125.000, workshop iklan lewat Zoom Rp 297.000.
+
+Hitungan v5:
+
+| Skenario | Online 1 / 2 | Workshop / coaching | Modernpreneur | Sanggabiz terhadap tarif penuh | Per jam Mas Putra |
+|---|---|---|---|---|---|
+| Berhenti setelah kelas 1 | 40 / 0 | 0 / 0 | 1.493.200 | -13.006.800 | sekitar 150.000 |
+| Kelas online saja | 120 / 50 | 0 / 0 | 13.799.225 | -11.950.775 | sekitar 690.000 |
+| Batas bawah offline | 120 / 50 | 25 / 0 | 6.575.475 | -8.333.275 | sekitar 170.000 |
+| Dasar | 120 / 50 | 30 / 7 | 33.619.225 | -168.275 | sekitar 540.000 |
+| Optimis | 200 / 80 | 40 / 10 | 68.013.400 | 16.571.400 | sekitar 1.100.000 |
+| Online konservatif (Bab 3.6) | 60 / 25 | 0 / 0 | 5.999.613 | -19.750.387 | |
+
+Biaya Fase 0: vendor Rp 3.600.000 (iklan 2 x Rp 1.500.000, Zoom 2 bulan x Rp 300.000), jasa tim Rp 25.750.000 tidak ditagih. Kelas online 1 menutup seluruh biaya vendor Fase 0 mulai 31 pembeli.
+
+Yang perlu diputuskan pimpinan Sanggabiz:
+1. Di v5 risiko pindah ke Sanggabiz. Modernpreneur tidak pernah rugi di skenario mana pun, sedangkan Sanggabiz baru impas di skenario dasar dan rugi sekitar Rp 12 - 20 juta terhadap tarif penuh bila hanya kelas online yang jalan. Pilihan: bagi hasil online dinaikkan untuk Sanggabiz (misalnya 60:40), atau sebagian jasa Fase 0 ditagih tetap.
+2. Persetujuan bagi hasil 50:50 atas kelas online dan 20 persen atas laba tatap muka.
+
+Yang perlu dicek:
+1. Apakah Modernpreneur sudah punya akun Zoom berbayar. Bila ya, baris lisensi dihapus.
+2. Harga Zoom USD 15,99 per bulan dibulatkan Rp 300.000 tanpa kurs dan PPN yang pasti.
+3. Pemeriksa gaya menandai kata "murah" di URL rujukan Jakpat. URL itu salinan sumber dan tidak diubah.
+
+## 11. Versi 6 (4 Desember 2026)
+
+Permintaan tim (kutipan, tidak diubah):
+
+> ada revisi dikit terkait  cara menyampaikan bahwa ini program yang kita coba pertama kali, sudur pandangnya adalah ini program sebelumnya sana sudah jalan tapi untuk melaksanakan dengan sanggabiz perlu rasanya kita adakan test dulu apakah sesuai dengan audiance sanggabiz dan cocok dengan audiance modernprenues, makanya sudut pandangnya bukan pelatihan online sebagia judul, tapi tekesan "perjlanan pelatihan offline moderenprenuer" semacam itu, jadi dibawah baru di jelaskan harus ada pelatihan online dengan detail seperti di proposal versi terbaru
+
+Yang berubah dari v5 (angka tidak berubah):
+1. Judul menjadi "Perjalanan Pelatihan Offline Modernpreneur di Jakarta". Kartu sampul: tujuan, langkah awal, titik keputusan.
+2. Kelas online disebut uji kecocokan, bukan uji pasar. Alasannya ditulis di ringkasan, Bab 1.2, dan Bab 3: program online Modernpreneur sudah berjalan, yang diuji adalah kerja sama dengan Sanggabiz dan kecocokan dengan audiens kedua pihak.
+3. Audiens Sanggabiz ikut diuji: undangan ke jaringan, alumni, dan klien korporat Sanggabiz dengan tautan pendaftaran terpisah. Ukuran pendukung baru di Bab 2.2: pembeli dari jaringan Sanggabiz, 20 atau lebih. Ukuran ini tidak menghentikan program.
+4. Pita visual alur: "Langkah awal (Fase 0)" dan "Tujuan (Fase 1 dan 2)".
+
+Isian baru: jumlah kontak jaringan dan alumni Sanggabiz (Bab 7.1). Angka 20 pembeli dari jaringan Sanggabiz adalah usulan awal dan perlu disesuaikan setelah jumlah kontak itu diketahui.
+
+## 12. Versi 7 (4 Desember 2026)
+
+Permintaan tim (kutipan, tidak diubah):
+
+> cek versi 6 ini, aku pengen pembuakaannya gitu, tapi 2 kelas onlien aku rasa terlalu berat, fase 0 ada 1 kelas online aja dan di jadikan benchmart dan cara untuk pengadaaan kelas offline
+
+Hasil pengecekan berkas v6 yang diunggah tim: hanya paragraf pembuka Ringkasan yang disunting. Kalimat "Yang baru ada dua: kelas tatap muka, dan menjalankannya bersama Sanggabiz" dihapus, "menarik audiens Sanggabiz" menjadi "menarik audiens Sanggabiz dan Modernpreneur", dan ditambah "(program bersama sanggabiz)". Suntingan ini dipakai di v7, dengan "dua kelas online" menjadi "satu kelas online" dan huruf awal Sanggabiz dikapitalkan.
+
+Yang berubah dari v6:
+1. Fase 0 hanya satu kelas online, Selasa 19 Januari 2027, 19.30 - 21.30 WIB, Rp 99.000 - 149.000.
+2. Kelas online punya dua tugas: angka patokan untuk merencanakan tatap muka (Bab 3.3, enam patokan dan kegunaannya) dan pintu pendaftaran tatap muka (kursi prioritas dibuka di akhir kelas, tenggat 31 Januari 2027).
+3. Titik keputusan menjadi tiga: 1 Februari (tanda jadi tatap muka, ukuran utama), 3 April (H-14 workshop), 8 Mei (coaching).
+4. Biaya Fase 0 turun: vendor Rp 1.800.000 (iklan Rp 1.500.000, Zoom 1 bulan), jasa tim Rp 17.900.000 tidak ditagih. Admin dan manajer proyek masing-masing 0,4 orang-bulan.
+5. Uang tanda jadi tidak masuk bagi hasil kelas online. Uang itu bagian harga workshop.
+6. Visual alur baru `alurSatuKelas` dengan kartu patokan. Keluaran di `_build/visual-v7/`.
+
+Hitungan v7:
+
+| Skenario | Pembeli online | Workshop / coaching | Modernpreneur | Sanggabiz terhadap tarif penuh | Per jam Mas Putra |
+|---|---|---|---|---|---|
+| Berhenti setelah kelas online | 40 | 0 / 0 | 1.493.200 | -16.406.800 | sekitar 110.000 |
+| Kelas online saja | 120 | 0 / 0 | 6.279.600 | -11.620.400 | sekitar 450.000 |
+| Batas bawah tatap muka | 120 | 25 / 0 | -944.150 | -8.002.900 | |
+| Dasar | 120 | 30 / 7 | 26.099.600 | 162.100 | sekitar 470.000 |
+| Optimis | 200 | 40 / 10 | 55.442.000 | 11.850.000 | sekitar 990.000 |
+
+Catatan: dengan satu kelas online, pada batas bawah tatap muka Modernpreneur rugi sekitar Rp 0,9 juta (di v6 masih untung Rp 6,6 juta, karena ada pendapatan kelas online kedua). Sanggabiz tetap menanggung sebagian besar risiko di Fase 0.
+
+## 13. Versi 8 (8 Desember 2026)
+
+Masukan tim (kutipan, tidak diubah):
+
+> kita mulai dari reisi dulu,s etelah aku pikir kok suruh bayar 1,5 juta agak gmana gitu,
+
+Hasil diskusi: nominalnya kecil bagi Mas Putra, tetapi meminta mitra membayar di depan pada langkah pertama kerja sama memberi kesan Sanggabiz menjual jasa dan mitra yang menanggung modal.
+
+Yang berubah dari v7:
+1. Mas Putra tidak keluar uang di depan di Fase 0.
+2. Zoom memakai akun berbayar yang sudah dimiliki Sanggabiz atau Modernpreneur. Baris lisensi Rp 300.000 dihapus. [ISI TIM: akun Zoom yang dipakai]
+3. Iklan dua tahap: uji Rp 500.000 selama 5 - 7 hari ditalangi Sanggabiz, lanjutan Rp 1.000.000 hanya bila biaya iklan per pembeli paling banyak sepertiga harga pendaftar awal, dibayar dari uang tiket yang sudah masuk. Batas sepertiga adalah usulan awal.
+4. Iklan dijalankan dari akun iklan Meta milik Modernpreneur dan dikelola tim Sanggabiz, supaya data audiens tetap milik Modernpreneur.
+5. Dari uang tiket, talangan Sanggabiz dikembalikan dulu, lalu sisa setelah biaya iklan dibagi 50:50. Bila uang tiket tidak menutup biaya iklan, selisihnya ditanggung Sanggabiz.
+6. Istilah "biaya vendor" di Fase 0 diganti "biaya iklan". Di Fase 1 dan 2 istilah "biaya vendor" tetap dipakai.
+
+Hitungan v8 (biaya iklan Fase 0 Rp 1.500.000, tertutup mulai 13 pembeli, jasa tim Fase 0 Rp 17.900.000 tidak ditagih):
+
+| Skenario | Modernpreneur | Sanggabiz terhadap tarif penuh |
+|---|---|---|
+| Berhenti setelah kelas online, 40 pembeli | 1.643.200 | -16.256.800 |
+| Kelas online saja, 120 pembeli | 6.429.600 | -11.470.400 |
+| Batas bawah tatap muka | -794.150 | -7.852.900 |
+| Dasar | 26.249.600 | 312.100 |
+| Optimis | 55.592.000 | 12.000.000 |
+
+Rugi kecil Modernpreneur di batas bawah berasal dari workshop dengan 25 peserta, bukan dari Fase 0.
+
+Keputusan pimpinan Sanggabiz: Sanggabiz kini menanggung waktu tim Rp 17,9 juta dan risiko uang tunai paling banyak Rp 500.000 di Fase 0.
+
+## 14. Versi 9, konsep tanpa angka uang (8 Desember 2026)
+
+Permintaan tim (kutipan, tidak diubah):
+
+> lanjutkan dong untuk v2 tapi gak ada perhiutngan dulu nominal uang, dan buat lebih general lagi intinya aja dulu di awal kita melakuakn kelas online dulu ada break point tadi dll, buat lebih halus ya, ide awalnya tetep sama kayak v7
+
+Tafsiran Claude: "v2" dibaca sebagai versi berikutnya dalam bentuk konsep. Dokumen diberi nomor v9 supaya urut dengan versi sebelumnya. Koreksi bila maksudnya lain.
+
+Isi: dokumen konsep 8 halaman, dibuat oleh `_build/build_konsep.js`, keluaran visual di `_build/visual-konsep-v9/`.
+1. Tanpa angka uang dan tanpa harga. Batas di titik keputusan ditulis "batas yang disepakati bersama", disusun dari titik impas setelah data dipelajari.
+2. Ide sama dengan v7: satu kelas online di awal sebagai patokan dan pintu pendaftaran, titik keputusan (lanjut, ubah cara, berhenti dulu), workshop tatap muka, coaching.
+3. Jadwal ditulis per bulan: kelas online Januari 2027, keputusan awal Februari, workshop April 2027 setelah Idul Fitri, coaching Mei - Juni 2027.
+4. Prinsip kerja sama mengikuti v8: Mas Putra tidak keluar uang di depan, risiko awal ditanggung bersama, hasil kelas online dibagi setelah biaya promosi tertutup dengan besaran yang disepakati, uang dan data peserta milik Modernpreneur.
+5. Paragraf pembuka memakai suntingan tim pada v6, disesuaikan ke satu kelas online dan tanpa angka.
+
+Proposal lengkap dengan angka tetap v8. Konsep v9 dipakai untuk diskusi awal dengan Mas Putra.
+
+## 15. Versi 10, konsep tanpa hal berbayar di isi utama (8 Desember 2026)
+
+Masukan tim atas tabel Peran Masing-Masing di konsep v9 (kutipan, tidak diubah):
+
+> takeout hal2 berbau pemayaran seperti iklan, hal yan gberbayar di obrolin lebih lanjut aja kalau setuju ide besar ini . kurang lebih begitu, dan hal ini di tulis juga di note atau bagian khusus terkait iklan atau hal pembayaran lain seperti zoom dl
+
+Yang berubah dari konsep v9:
+1. Iklan, Zoom, tempat, konsumsi, perlengkapan, bagi hasil, talangan, dan "tidak keluar uang di depan" dikeluarkan dari isi utama, tabel peran, prinsip kerja sama, dan visual alur.
+2. Bab baru "6. Hal yang Berkaitan dengan Biaya" berisi tujuh hal yang dibahas setelah ide besar disepakati: promosi berbayar, platform kelas online, platform pendaftaran dan pembayaran, tempat dan konsumsi tatap muka, jasa tim Sanggabiz, pembagian hasil, dan tanda jadi peserta.
+3. Prinsip kerja sama kini tanpa unsur biaya: melangkah setahap demi setahap, keputusan dari angka nyata, pembagian peran, data peserta milik Modernpreneur, laporan terbuka di setiap titik keputusan, dan pencatatan supaya bisa diulang.
+4. Tanda jadi peserta tetap disebut di bagian titik keputusan karena menjadi ukuran utama peminat tatap muka. Besarnya dibahas di Bab 6.
+
+Dokumen dibuat oleh `_build/build_konsep.js`. Arsip konsep v9: `_build/build_konsep_v9.js`. Visual v10 di `_build/visual-konsep-v10/`.
+
+## 16. Versi 11, konsep dikerjakan dan diputuskan bersama (8 Desember 2026)
+
+Masukan tim (kutipan, tidak diubah):
+
+> Data peserta tetap milik besama, karena ada user sanggabiz juga alam peserta itu, dan sanggabiz juga ikut menggunakna jejarignnya juga. jadiprinsipnya ini di kejrkana berasama di putuskan besama. hal2 lain di bahas setelah ide besar ini di setuui, jadi gak papa kalau ada masukan atau hal lain
+
+Yang berubah dari konsep v10:
+1. Data peserta menjadi milik bersama, karena peserta datang dari jaringan Modernpreneur dan Sanggabiz. Cara memakai dan menjaganya disepakati bersama. Sebelumnya tertulis milik Modernpreneur.
+2. Prinsip pertama: dikerjakan bersama, diputuskan bersama. Kedua pihak mengajak jaringan masing-masing.
+3. Kalimat penutup prinsip: konsep ini titik awal, hal lain dibahas setelah ide besar disepakati, masukan dan usulan Mas Putra sangat diharapkan.
+4. Bab 6 diganti judul menjadi "Hal yang Dibahas Setelah Ide Besar Disepakati", ditambah baris pengelolaan data peserta bersama, dan kalimat bahwa daftar bisa bertambah sesuai masukan Mas Putra.
+
+Catatan untuk proposal v8: v8 masih menulis data audiens dan iklan milik Modernpreneur. Bila v8 dipakai lagi, sesuaikan dengan prinsip data milik bersama.
+
